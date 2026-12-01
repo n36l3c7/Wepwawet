@@ -18,21 +18,21 @@ classifiers = [
   "Topic :: System :: Networking",
 ]
 dependencies = [
-  "fastapi>=0.115",
-  "uvicorn>=0.32",
-  "httpx>=0.28",
-  "pydantic>=2.9",
-  "sqlalchemy>=2.0.36",
-  "typer>=0.15",
+  "fastapi>=0.165.0",
+  "uvicorn>=0.55.0",
+  "httpx>=0.29.0",
+  "pydantic>=2.14.4",
+  "sqlalchemy>=2.1.9",
+  "typer>=0.29.3",
   "rich>=13.9",
-  "maxminddb>=3.0",
+  "maxminddb>=3.3.0",
   "dnspython>=2.7",
-  "h3>=4.1",
+  "h3>=4.5.1",
 ]
 
 [project.optional-dependencies]
 # Desktop window: pywebview on Qt WebEngine (LGPL PySide6, Chromium engine for MapLibre's WebGL).
-gui = ["pywebview[pyside6]>=5.3"]
+gui = ["pywebview[pyside6]>=6.2.1"]
 
 [project.scripts]
 wepwawet = "wepwawet.cli.main:run"
@@ -46,7 +46,7 @@ Changelog = "https://github.com/n36l3c7/Wepwawet/blob/main/CHANGELOG.md"
 [dependency-groups]
 dev = [
     "pytest>=8.3",
-    "ruff>=0.8",
+    "ruff>=0.17.6",
     "mypy>=1.13",
     "pre-commit>=4.0",
     "respx>=0.22",
@@ -54,7 +54,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["hatchling>=1.26"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
